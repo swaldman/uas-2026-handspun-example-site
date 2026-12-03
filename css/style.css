@@ -1,0 +1,30 @@
+@font-face {
+   font-family: 'Chicle';
+   src: url('../font/Chicle/Chicle-Regular.ttf');
+   font-display: swap;
+}
+@font-face {
+   font-family: 'CrimsonText';
+   src: url('../font/Crimson_Text/CrimsonText-Regular.ttf');
+   font-display: swap;
+}
+body {
+    margin-left: min(20vw, 300px);
+    margin-right: min(20vw, 300px);
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    font-family: 'CrimsonText';
+    font-size: 14pt;
+}
+h1, h2 {
+   font-family: 'Chicle';
+}
+body > ul > li {
+    margin-top: 0.5rem;
+}
+code {
+    font-size: 10pt;
+}
+.triangle {
+    font-size: 8pt;
+}
